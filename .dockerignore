@@ -1,0 +1,11 @@
+target/
+.git/
+.gitignore
+.idea/
+*.iml
+.env
+.env.*
+!.env.example
+docker-compose.yml
+Dockerfile
+HELP.md
